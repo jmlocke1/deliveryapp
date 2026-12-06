@@ -27,14 +27,12 @@ import avif from 'gulp-avif';
 
 function css( done ) {
 	// Compilar sass
-	// pasos: 1 - Identificar archivo, 2- Compilarla, 3 - Guardar el .css
+	// pasos: 1 - Identificar archivo, 2 - Compilarla, 3 - Guardar el .css
 	src('src/scss/app.scss')
 		.pipe( plumber() )
 		.pipe( sourcemaps.init() )
-		// Compila css minificado
-		// .pipe( sass({ outputStyle: 'compressed'}) )
-		.pipe( sass() )
-		.pipe( postcss([autoprefixer(), cssnano() ]) )
+		.pipe( sass({ outputStyle: 'expanded' }) )
+		.pipe( postcss([ autoprefixer() ]) ) // Se quita cssnano()
 		.pipe( sourcemaps.write('.') )
 		.pipe( dest('build/css') );
 	done();
