@@ -1,4 +1,5 @@
-@use 'variables' as v; 
+@use 'variables' as v;
+@use 'sass:color';
 
 /** Media Queries **/
 @mixin telefono {
@@ -36,7 +37,7 @@
 
     &:hover {
         cursor: pointer;
-        background-color: darken($color, 10);
+        background-color: color.adjust($color, $lightness: -10%);
     }
 
     @include tablet {
@@ -47,5 +48,5 @@
 @mixin grid($columnas, $espaciado ) {
     display: grid;
     gap: $espaciado;
-    grid-template-columns: repeat($columnas, 1fr);
+    grid-template-columns: repeat($columnas, 1fr); 
 }
