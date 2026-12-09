@@ -27,9 +27,14 @@ a {
     text-decoration: none;
 }
 
-img {
+picture {
     max-width: 100%;
     display: block;
+}
+
+picture img {
+    display: block;
+    width: 100%;
 }
 
 h1, h2, h3 {

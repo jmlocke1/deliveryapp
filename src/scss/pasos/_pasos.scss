@@ -5,7 +5,7 @@
     margin-top: v.$separacion;
 
     &__wave {
-        margin: 0 0 -1px 0;
+        margin-bottom: -1px;
     }
     &__contenido {
         background-color: v.$primario;
@@ -14,8 +14,8 @@
         text-align: center;
         color: v.$blanco;
         &--descripcion {
-            display: block;
             font-size: 1.8rem;
+            display: block;
         }
     }
     &__grid {
